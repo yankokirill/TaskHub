@@ -1,0 +1,23 @@
+# Встроенные артефакты
+bin/
+obj/
+packages/
+*.user
+*.suo
+
+# Результаты сборки
+*.dll
+*.exe
+*.pdb
+
+# Папки зависимостей (NuGet packages)
+packages/
+*.nupkg
+
+# Rider / VS Code / IDEA
+.idea/
+.vs/
+.vscode/
+
+# Результаты тестов
+TestResults/
